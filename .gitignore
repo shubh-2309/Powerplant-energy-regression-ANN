@@ -1,0 +1,8 @@
+# Trained model weights
+best_model.pt
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
