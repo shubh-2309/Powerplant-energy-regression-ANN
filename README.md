@@ -36,7 +36,6 @@ Predictions land within roughly ±4 MW of the actual output on held-out data.
 | File | Description |
 |------|-------------|
 | [`ANN_Regression.ipynb`](ANN_Regression.ipynb) | Main notebook: data prep, model, training, evaluation. |
-| [`Neuron.ipynb`](Neuron.ipynb) | Scratch notebook demonstrating a single `nn.Linear` neuron. |
 | [`powerplant_data.csv`](powerplant_data.csv) | The dataset. |
 
 ## Run it
